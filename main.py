@@ -10,7 +10,7 @@ YOU NEED
 1 tbsp butter + 1 tsp oil; 1 garlic clove, grated
 2 tsp white miso + 1 tsp soy + 1 tsp honey or sugar
 1 egg; 80 g frozen peas; 1 tsp lemon juice or vinegar
-Chilli flakes and black pepper
+Chilli flakes, black pepper
 
 METHOD
 1. Boil noodles in salted water; peas in last 2 minutes.
