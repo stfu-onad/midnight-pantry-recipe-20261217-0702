@@ -16,7 +16,7 @@ METHOD
 1. Boil noodles in salted water; peas in last 2 minutes.
    Save 150 ml starchy water, then drain.
 2. Melt butter/oil on low; garlic 30 seconds, sweet not brown.
-3. Whisk miso, soy, honey, 80 ml hot noodle water: glossy sauce.
+3. Whisk miso, soy, honey, 80 ml hot noodle water: sauce.
 4. Off heat, toss noodles/peas through it, loosening with
    splashes of noodle water until strands shine.
 5. Push noodles aside, crack in egg, cover 2 min: jammy yolk.
